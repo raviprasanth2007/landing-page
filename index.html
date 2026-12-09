@@ -1,77 +1,235 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Build your next big idea with LaunchPad.">
-  <title>LaunchPad | Bring Your Ideas to Life</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Build your next big idea with LaunchPad.">
+
+    <title>LaunchPad | Bring Your Ideas to Life</title>
+
+    <!-- Connect CSS -->
+    <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
-  <header>
-    <nav aria-label="Main navigation">
-      <a href="#">LaunchPad</a>
-      <ul>
-        <li><a href="#features">Features</a></li>
-        <li><a href="#about">About</a></li>
-        <li><a href="#contact">Contact</a></li>
-      </ul>
-    </nav>
-  </header>
 
-  <main>
-    <section aria-labelledby="hero-heading">
-      <h1 id="hero-heading">Turn Your Ideas Into Reality</h1>
-      <p>
-        Discover simple tools to build, manage, and grow your next project.
-        Start your journey with LaunchPad today.
-      </p>
-      <a href="#contact">Get Started</a>
-      <a href="#features">Explore Features</a>
-    </section>
+    <!-- Navigation Bar -->
+    <header>
+        <nav class="navbar">
+            <a href="#" class="logo">Launch<span>Pad.</span></a>
 
-    <hr>
+            <ul class="nav-links">
+                <li><a href="#features">Features</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
 
-    <section id="features" aria-labelledby="features-heading">
-      <h2 id="features-heading">Our Features</h2>
+            <a href="#contact" class="nav-button">Get Started</a>
+        </nav>
+    </header>
 
-      <article>
-        <h3>Easy to Use</h3>
-        <p>Get started quickly with tools designed for beginners and professionals.</p>
-      </article>
+    <!-- Hero Section -->
+    <main>
 
-      <article>
-        <h3>Work Together</h3>
-        <p>Share ideas and collaborate with your team in one place.</p>
-      </article>
+        <section class="hero">
+            <div class="hero-content">
 
-      <article>
-        <h3>Grow Your Project</h3>
-        <p>Keep your work organized as your ideas become bigger.</p>
-      </article>
-    </section>
+                <span class="tagline">WELCOME TO LAUNCHPAD</span>
 
-    <hr>
+                <h1>
+                    Turn Your Ideas
+                    <span>Into Reality.</span>
+                </h1>
 
-    <section id="about" aria-labelledby="about-heading">
-      <h2 id="about-heading">About LaunchPad</h2>
-      <p>
-        We help creators and teams bring their ideas to life through
-        practical tools and a simple approach.
-      </p>
-    </section>
+                <p>
+                    Discover simple tools to build, manage, and grow
+                    your next project. Start your journey with
+                    LaunchPad today.
+                </p>
 
-    <hr>
+                <div class="hero-buttons">
+                    <a href="#contact" class="primary-btn">
+                        Get Started →
+                    </a>
 
-    <section id="contact" aria-labelledby="contact-heading">
-      <h2 id="contact-heading">Contact Us</h2>
-      <p>Have a question? Send us an email to get started.</p>
-      <a href="mailto:hello@example.com">hello@example.com</a>
-    </section>
-  </main>
+                    <a href="#features" class="secondary-btn">
+                        Explore Features
+                    </a>
+                </div>
 
-  <footer>
-    <p>&copy; 2026 LaunchPad. All rights reserved.</p>
-    <a href="#">Back to Top</a>
-  </footer>
+                <div class="hero-stats">
+                    <div>
+                        <h3>100%</h3>
+                        <p>Simple Experience</p>
+                    </div>
+
+                    <div>
+                        <h3>24/7</h3>
+                        <p>Creative Support</p>
+                    </div>
+
+                    <div>
+                        <h3>∞</h3>
+                        <p>Possibilities</p>
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="hero-visual">
+                <div class="visual-card">
+                    <div class="visual-icon">🚀</div>
+                    <h2>Dream Big.</h2>
+                    <h2 class="gradient-text">Build Bigger.</h2>
+                    <p>Your next big idea starts here.</p>
+
+                    <div class="progress-area">
+                        <div class="progress-info">
+                            <span>Project Progress</span>
+                            <span>85%</span>
+                        </div>
+
+                        <div class="progress-bar">
+                            <div class="progress-fill"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </section>
+
+        <!-- Features Section -->
+        <section id="features" class="features section">
+
+            <div class="section-heading">
+                <span class="tagline">WHAT WE OFFER</span>
+                <h2>Everything You Need to <span>Succeed.</span></h2>
+                <p>
+                    Powerful and simple tools to turn your ideas
+                    into meaningful projects.
+                </p>
+            </div>
+
+            <div class="feature-container">
+
+                <article class="feature-card">
+                    <div class="feature-icon">⚡</div>
+                    <h3>Easy to Use</h3>
+                    <p>
+                        Get started quickly with tools designed
+                        for beginners and professionals.
+                    </p>
+                    <a href="#contact">Learn More →</a>
+                </article>
+
+                <article class="feature-card">
+                    <div class="feature-icon">🤝</div>
+                    <h3>Work Together</h3>
+                    <p>
+                        Share ideas and collaborate with your
+                        team in one convenient place.
+                    </p>
+                    <a href="#contact">Learn More →</a>
+                </article>
+
+                <article class="feature-card">
+                    <div class="feature-icon">📈</div>
+                    <h3>Grow Your Project</h3>
+                    <p>
+                        Keep your work organized as your
+                        ideas become bigger and better.
+                    </p>
+                    <a href="#contact">Learn More →</a>
+                </article>
+
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="about section">
+
+            <div class="about-content">
+                <span class="tagline">ABOUT LAUNCHPAD</span>
+
+                <h2>
+                    Your Ideas Deserve
+                    <span>A Great Start.</span>
+                </h2>
+
+                <p>
+                    We help creators and teams bring their ideas
+                    to life through practical tools and a simple
+                    approach.
+                </p>
+
+                <p>
+                    Whether you are starting a new project or
+                    growing an existing one, LaunchPad gives
+                    you the foundation to move forward.
+                </p>
+
+                <a href="#contact" class="primary-btn">
+                    Start Your Journey →
+                </a>
+            </div>
+
+            <div class="about-visual">
+                <div class="about-icon">💡</div>
+                <h3>Think. Create. Grow.</h3>
+                <p>Make your ideas happen.</p>
+            </div>
+
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact section">
+
+            <span class="tagline">LET'S CONNECT</span>
+
+            <h2>Ready to Build Something <span>Amazing?</span></h2>
+
+            <p>
+                Have a question or a great idea?
+                Let's start a conversation.
+            </p>
+
+            <a href="mailto:hello@example.com" class="primary-btn">
+                Contact Us →
+            </a>
+
+            <p class="email">
+                Email: hello@example.com
+            </p>
+
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+
+        <div class="footer-content">
+            <a href="#" class="logo">Launch<span>Pad.</span></a>
+
+            <p>
+                Turning creative ideas into reality.
+            </p>
+
+            <div class="footer-links">
+                <a href="#features">Features</a>
+                <a href="#about">About</a>
+                <a href="#contact">Contact</a>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>© 2026 LaunchPad. All rights reserved.</p>
+            <a href="#">Back to Top ↑</a>
+        </div>
+
+    </footer>
+
 </body>
 </html>
