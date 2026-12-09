@@ -1,101 +1,170 @@
 
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <meta name="description" content="Build your next big idea with LaunchPad.">
+    <meta name="description" content="LaunchPad helps you transform creative ideas into reality with simple and powerful tools.">
 
-    <title>LaunchPad | Bring Your Ideas to Life</title>
+    <title>LaunchPad | Build Your Future</title>
 
-    <!-- Connect CSS -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+
     <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
 
-    <!-- Navigation Bar -->
-    <header>
+    <!-- Background Effects -->
+    <div class="background-effects">
+        <div class="glow glow-one"></div>
+        <div class="glow glow-two"></div>
+        <div class="glow glow-three"></div>
+    </div>
+
+    <!-- Navigation -->
+    <header class="header">
         <nav class="navbar">
-            <a href="#" class="logo">Launch<span>Pad.</span></a>
+
+            <a href="#" class="logo">
+                Launch<span>Pad</span><span class="logo-dot">.</span>
+            </a>
 
             <ul class="nav-links">
+                <li><a href="#home" class="active">Home</a></li>
                 <li><a href="#features">Features</a></li>
                 <li><a href="#about">About</a></li>
                 <li><a href="#contact">Contact</a></li>
             </ul>
 
-            <a href="#contact" class="nav-button">Get Started</a>
+            <a href="#contact" class="nav-btn">
+                Let's Talk <span>↗</span>
+            </a>
+
         </nav>
     </header>
 
-    <!-- Hero Section -->
     <main>
 
-        <section class="hero">
+        <!-- Hero Section -->
+        <section id="home" class="hero">
+
             <div class="hero-content">
 
-                <span class="tagline">WELCOME TO LAUNCHPAD</span>
-
-                <h1>
-                    Turn Your Ideas
-                    <span>Into Reality.</span>
-                </h1>
-
-                <p>
-                    Discover simple tools to build, manage, and grow
-                    your next project. Start your journey with
-                    LaunchPad today.
-                </p>
-
-                <div class="hero-buttons">
-                    <a href="#contact" class="primary-btn">
-                        Get Started →
-                    </a>
-
-                    <a href="#features" class="secondary-btn">
-                        Explore Features
-                    </a>
+                <div class="announcement">
+                    <span class="live-dot"></span>
+                    YOUR IDEAS. OUR PLATFORM.
+                    <span class="announcement-arrow">↗</span>
                 </div>
 
-                <div class="hero-stats">
-                    <div>
-                        <h3>100%</h3>
-                        <p>Simple Experience</p>
+                <h1>
+                    Build Your
+                    <span class="gradient-text">Dream.</span>
+                    <br>
+                    Create Your
+                    <span class="gradient-text">Future.</span>
+                </h1>
+
+                <p class="hero-description">
+                    Every great achievement starts with an idea.
+                    We provide the tools, creativity, and inspiration
+                    to turn your vision into something extraordinary.
+                </p>
+
+                <div class="hero-actions">
+
+                    <a href="#contact" class="primary-btn">
+                        Get Started <span>↗</span>
+                    </a>
+
+                    <a href="#features" class="outline-btn">
+                        Explore Platform <span>↓</span>
+                    </a>
+
+                </div>
+
+                <div class="hero-trust">
+                    <div class="avatar-stack">
+                        <span>🚀</span>
+                        <span>💡</span>
+                        <span>⚡</span>
                     </div>
 
+                    <p>
+                        <strong>Ideas start here.</strong>
+                        <br>
+                        Possibilities never end.
+                    </p>
+                </div>
+
+            </div>
+
+            <!-- Hero Illustration -->
+            <div class="hero-visual">
+
+                <div class="orbit orbit-one"></div>
+                <div class="orbit orbit-two"></div>
+
+                <div class="floating-card card-top">
+                    <span class="floating-icon">✦</span>
                     <div>
-                        <h3>24/7</h3>
-                        <p>Creative Support</p>
+                        <strong>Think Bigger</strong>
+                        <small>Think beyond limits</small>
+                    </div>
+                </div>
+
+                <div class="main-visual-card">
+
+                    <div class="visual-top">
+                        <span class="status-dot"></span>
+                        <span>YOUR NEXT BIG IDEA</span>
+                        <span class="visual-menu">•••</span>
                     </div>
 
+                    <div class="rocket-container">
+                        <div class="rocket-circle">
+                            <span>🚀</span>
+                        </div>
+                    </div>
+
+                    <h2>Dream it.</h2>
+                    <h2 class="gradient-text">Build it.</h2>
+
+                    <p>Your journey starts with one step.</p>
+
+                    <div class="visual-progress">
+
+                        <div class="progress-heading">
+                            <span>Creative energy</span>
+                            <strong>100%</strong>
+                        </div>
+
+                        <div class="progress-track">
+                            <div class="progress-value"></div>
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <div class="floating-card card-bottom">
+                    <span class="success-icon">✓</span>
                     <div>
-                        <h3>∞</h3>
-                        <p>Possibilities</p>
+                        <strong>Idea Unlocked</strong>
+                        <small>Ready to grow</small>
                     </div>
                 </div>
 
             </div>
 
-            <div class="hero-visual">
-                <div class="visual-card">
-                    <div class="visual-icon">🚀</div>
-                    <h2>Dream Big.</h2>
-                    <h2 class="gradient-text">Build Bigger.</h2>
-                    <p>Your next big idea starts here.</p>
-
-                    <div class="progress-area">
-                        <div class="progress-info">
-                            <span>Project Progress</span>
-                            <span>85%</span>
-                        </div>
-
-                        <div class="progress-bar">
-                            <div class="progress-fill"></div>
-                        </div>
-                    </div>
-                </div>
+            <div class="hero-bottom">
+                <span>SCROLL TO EXPLORE</span>
+                <span class="scroll-line"></span>
             </div>
 
         </section>
@@ -103,105 +172,221 @@
         <!-- Features Section -->
         <section id="features" class="features section">
 
-            <div class="section-heading">
-                <span class="tagline">WHAT WE OFFER</span>
-                <h2>Everything You Need to <span>Succeed.</span></h2>
+            <div class="section-header">
+
+                <span class="section-tag">✦ WHAT WE OFFER</span>
+
+                <h2>
+                    Everything You Need.
+                    <br>
+                    <span class="gradient-text">One Powerful Platform.</span>
+                </h2>
+
                 <p>
-                    Powerful and simple tools to turn your ideas
-                    into meaningful projects.
+                    The right tools make a big difference.
+                    Discover what makes your journey easier.
                 </p>
-            </div>
-
-            <div class="feature-container">
-
-                <article class="feature-card">
-                    <div class="feature-icon">⚡</div>
-                    <h3>Easy to Use</h3>
-                    <p>
-                        Get started quickly with tools designed
-                        for beginners and professionals.
-                    </p>
-                    <a href="#contact">Learn More →</a>
-                </article>
-
-                <article class="feature-card">
-                    <div class="feature-icon">🤝</div>
-                    <h3>Work Together</h3>
-                    <p>
-                        Share ideas and collaborate with your
-                        team in one convenient place.
-                    </p>
-                    <a href="#contact">Learn More →</a>
-                </article>
-
-                <article class="feature-card">
-                    <div class="feature-icon">📈</div>
-                    <h3>Grow Your Project</h3>
-                    <p>
-                        Keep your work organized as your
-                        ideas become bigger and better.
-                    </p>
-                    <a href="#contact">Learn More →</a>
-                </article>
 
             </div>
+
+            <div class="feature-grid">
+
+                <article class="feature-card">
+
+                    <div class="feature-top">
+                        <div class="feature-icon purple">⚡</div>
+                        <span class="feature-number">01</span>
+                    </div>
+
+                    <h3>Simple & Powerful</h3>
+
+                    <p>
+                        Start quickly with easy-to-use tools
+                        designed to make your workflow simple
+                        and productive.
+                    </p>
+
+                    <a href="#contact" class="feature-link">
+                        Discover More <span>↗</span>
+                    </a>
+
+                </article>
+
+                <article class="feature-card featured-card">
+
+                    <div class="feature-top">
+                        <div class="feature-icon blue">◈</div>
+                        <span class="feature-number">02</span>
+                    </div>
+
+                    <h3>Team Collaboration</h3>
+
+                    <p>
+                        Bring people together, share your ideas,
+                        and collaborate to achieve something
+                        extraordinary.
+                    </p>
+
+                    <a href="#contact" class="feature-link">
+                        Discover More <span>↗</span>
+                    </a>
+
+                </article>
+
+                <article class="feature-card">
+
+                    <div class="feature-top">
+                        <div class="feature-icon pink">↗</div>
+                        <span class="feature-number">03</span>
+                    </div>
+
+                    <h3>Unlimited Growth</h3>
+
+                    <p>
+                        Organize your projects, track your
+                        progress, and turn small ideas into
+                        bigger achievements.
+                    </p>
+
+                    <a href="#contact" class="feature-link">
+                        Discover More <span>↗</span>
+                    </a>
+
+                </article>
+
+            </div>
+
         </section>
 
         <!-- About Section -->
         <section id="about" class="about section">
 
+            <div class="about-visual">
+
+                <div class="about-decoration decoration-one"></div>
+                <div class="about-decoration decoration-two"></div>
+
+                <div class="idea-card">
+
+                    <span class="idea-label">THE CREATIVE PROCESS</span>
+
+                    <div class="idea-symbol">💡</div>
+
+                    <h3>Ideas become reality.</h3>
+
+                    <div class="idea-steps">
+                        <span>01 Think</span>
+                        <span>02 Create</span>
+                        <span>03 Grow</span>
+                    </div>
+
+                </div>
+
+            </div>
+
             <div class="about-content">
-                <span class="tagline">ABOUT LAUNCHPAD</span>
+
+                <span class="section-tag">✦ ABOUT LAUNCHPAD</span>
 
                 <h2>
-                    Your Ideas Deserve
-                    <span>A Great Start.</span>
+                    Your Vision.
+                    <br>
+                    <span class="gradient-text">Our Inspiration.</span>
                 </h2>
 
                 <p>
-                    We help creators and teams bring their ideas
-                    to life through practical tools and a simple
-                    approach.
+                    We believe every idea has the potential
+                    to become something meaningful.
                 </p>
 
                 <p>
-                    Whether you are starting a new project or
-                    growing an existing one, LaunchPad gives
-                    you the foundation to move forward.
+                    LaunchPad is designed to help creators,
+                    students, and teams move from imagination
+                    to implementation with a simple and
+                    practical approach.
+                </p>
+
+                <div class="about-points">
+
+                    <div class="about-point">
+                        <span>✓</span>
+                        <p>Focus on what matters</p>
+                    </div>
+
+                    <div class="about-point">
+                        <span>✓</span>
+                        <p>Build with confidence</p>
+                    </div>
+
+                    <div class="about-point">
+                        <span>✓</span>
+                        <p>Grow without limits</p>
+                    </div>
+
+                </div>
+
+                <a href="#contact" class="primary-btn">
+                    Know More <span>↗</span>
+                </a>
+
+            </div>
+
+        </section>
+
+        <!-- Call To Action -->
+        <section class="cta section">
+
+            <div class="cta-content">
+
+                <span class="section-tag">✦ YOUR NEXT CHAPTER STARTS NOW</span>
+
+                <h2>
+                    Have an Idea?
+                    <br>
+                    <span class="gradient-text">Let's Make It Happen.</span>
+                </h2>
+
+                <p>
+                    Don't wait for the perfect moment.
+                    Start building something amazing today.
                 </p>
 
                 <a href="#contact" class="primary-btn">
-                    Start Your Journey →
+                    Start Your Journey <span>↗</span>
                 </a>
+
             </div>
 
-            <div class="about-visual">
-                <div class="about-icon">💡</div>
-                <h3>Think. Create. Grow.</h3>
-                <p>Make your ideas happen.</p>
-            </div>
+            <div class="cta-decoration">✦</div>
 
         </section>
 
         <!-- Contact Section -->
         <section id="contact" class="contact section">
 
-            <span class="tagline">LET'S CONNECT</span>
+            <div class="section-header">
 
-            <h2>Ready to Build Something <span>Amazing?</span></h2>
+                <span class="section-tag">✦ GET IN TOUCH</span>
 
-            <p>
-                Have a question or a great idea?
-                Let's start a conversation.
-            </p>
+                <h2>
+                    Let's Start a
+                    <span class="gradient-text">Conversation.</span>
+                </h2>
 
-            <a href="mailto:hello@example.com" class="primary-btn">
-                Contact Us →
-            </a>
+                <p>
+                    Have a question, suggestion, or exciting idea?
+                    We'd love to hear from you.
+                </p>
 
-            <p class="email">
-                Email: hello@example.com
-            </p>
+                <a href="mailto:hello@example.com" class="primary-btn">
+                    Send an Email <span>↗</span>
+                </a>
+
+                <p class="contact-email">
+                    hello@example.com
+                </p>
+
+            </div>
 
         </section>
 
@@ -210,23 +395,49 @@
     <!-- Footer -->
     <footer class="footer">
 
-        <div class="footer-content">
-            <a href="#" class="logo">Launch<span>Pad.</span></a>
+        <div class="footer-main">
 
-            <p>
-                Turning creative ideas into reality.
-            </p>
+            <div class="footer-brand">
 
-            <div class="footer-links">
+                <a href="#" class="logo">
+                    Launch<span>Pad</span><span class="logo-dot">.</span>
+                </a>
+
+                <p>
+                    Turning creative ideas into extraordinary realities.
+                </p>
+
+            </div>
+
+            <div class="footer-navigation">
+
+                <h4>Explore</h4>
+
+                <a href="#home">Home</a>
                 <a href="#features">Features</a>
                 <a href="#about">About</a>
                 <a href="#contact">Contact</a>
+
             </div>
+
+            <div class="footer-navigation">
+
+                <h4>Connect</h4>
+
+                <a href="mailto:hello@example.com">Email Us</a>
+                <a href="#contact">Get Started</a>
+                <a href="#home">Back to Top ↑</a>
+
+            </div>
+
         </div>
 
         <div class="footer-bottom">
+
             <p>© 2026 LaunchPad. All rights reserved.</p>
-            <a href="#">Back to Top ↑</a>
+
+            <p>Designed with creativity. Built with passion.</p>
+
         </div>
 
     </footer>
